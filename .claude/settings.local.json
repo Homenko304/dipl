@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import sys,json; c=json.load\\(sys.stdin\\)[0]; env=c['Config']['Env']; [print\\(e\\) for e in env if 'POSTGRES' in e]\")",
+      "Bash(venv/bin/alembic upgrade *)",
+      "Bash(curl -s -X POST http://localhost:8001/auth/register -H 'Content-Type: application/json' -d '{\"email\":\"admin@homa.ua\",\"password\":\"admin123\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -sv -X POST http://localhost:8001/auth/register -H 'Content-Type: application/json' -d '{\"email\":\"admin@homa.ua\",\"password\":\"admin123\"}')",
+      "Bash(venv/bin/pip show *)",
+      "Bash(docker exec *)",
+      "Bash(curl -s -X POST http://localhost:8001/auth/login -H 'Content-Type: application/json' -d '{\"email\":\"admin@homa.ua\",\"password\":\"admin123\"}')",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(./node_modules/.bin/tailwindcss init *)",
+      "Bash(npx shadcn-ui@latest init --yes)",
+      "Bash(npx shadcn@latest *)",
+      "Bash(pkill -f \"shadcn\")",
+      "Bash(npm run *)",
+      "Bash(docker compose *)",
+      "Bash(npx tsc *)",
+      "Bash(python -c ' *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 *)",
+      "Bash(npm start *)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(curl -s http://localhost:8001/topics?limit=50)",
+      "Bash(curl -s http://localhost:8001/terms)",
+      "Bash(curl -s -X POST http://localhost:8001/auth/login -H \"Content-Type: application/json\" -d '{\"email\":\"admin@homa.ua\",\"password\":\"admin123\"}')",
+      "WebFetch(domain:www.orbat85.nl)",
+      "WebSearch",
+      "WebFetch(domain:commons.wikimedia.org)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "Bash(curl -sL \"https://commons.wikimedia.org/wiki/Special:FilePath/NATO_Map_Symbol_-_Land_Equipment_-_Friendly_-_Mortar_-_Light.svg\")",
+      "Bash(curl -sL \"https://commons.wikimedia.org/wiki/Special:FilePath/NATO_Map_Symbol_-_Land_Equipment_-_Friendly_-_Machine_Gun_-_Light.svg\")",
+      "Bash(curl -sL \"https://commons.wikimedia.org/wiki/Special:FilePath/Military_Symbol_-_Friendly_Unit_\\(Bichrome_1.6x1_Frame\\)-_Anti-Tank_-_Missiles_\\(NATO_APP-6\\).svg\")",
+      "Bash(curl -sL \"https://commons.wikimedia.org/wiki/Special:FilePath/Military_Symbol_-_Friendly_Unit_\\(Bichrome_1.6x1_Frame\\)-_Infantry_-_Sniper_\\(NATO_APP-6B\\).svg\")"
+    ]
+  }
+}
